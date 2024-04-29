@@ -8,7 +8,7 @@ Builds for Windows and Linux can be found in our [releases](https://github.com/g
 
 #### MacOS
 
-Unfortunately, due to issues with M1 macs and Apple's dislike of non approved developers, users must build GWAT to use it on MacOS, refer to [Building on Linux/MacOS](TODO: link)
+Unfortunately, due to issues with M1 macs and Apple's dislike of non approved developers, users must build GWAT to use it on MacOS, refer to [Building on Linux/MacOS](https://github.com/gravitywaveanalysistool/gwat/wiki/Installation-and-Use#linuxmacos)
 
 ### GDL installation
 
