@@ -1,4 +1,4 @@
-# GWAT (Gravity Wave Analysis Tool)
+# GWAT (Gravity Wave Analysis Tool) User Manual
 
 [Installation](https://github.com/gravitywaveanalysistool/gwat/wiki/Installation)
 
