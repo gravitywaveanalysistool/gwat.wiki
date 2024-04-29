@@ -1,6 +1,7 @@
 # Data Formats
 
-GWAT supports two formats for data
+GWAT supports two formats for data\
+NOTE: Data should be quality controlled before using the GWAT
 
 ## Format 1
 Launch Date: date\
