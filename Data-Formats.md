@@ -7,9 +7,9 @@ Launch Date: date\
 Tropopauses: (optional)\
 Longitude: ...           Latitude: ...\
 ...\
-Profile Data:\
+Profile Data: \
 ...\
 
 ## Format 2
-UTC   LAT   Long   P   T   Hu   Ws   Wd   Alt   D   Rs
+UTC   LAT   Long   P   T   Hu   Ws   Wd   Alt   D   Rs\
 ...   ...   ...    ... ... ...  ...  ...  ...   ... ...
