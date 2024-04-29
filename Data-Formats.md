@@ -11,5 +11,5 @@ Profile Data:\
 ...\
 
 ## Format 2
-UTC   LAT   Long   P   T   Hu   Ws   Wd   Alt   D   Rs\
+UTC   LAT   Long   P   T   Hu   Ws   Wd   Alt   D   Rs
 ...   ...   ...    ... ... ...  ...  ...  ...   ... ...
