@@ -4,12 +4,10 @@ GWAT supports two formats for data\
 NOTE: Data should be quality controlled before using the GWAT
 
 ## Format 1
-Launch Date: date\
-Tropopauses: (optional)\
-Longitude: ...           Latitude: ...\
-...\
-Profile Data: \
-...
+The first format is a file that contains both header data and profile data in separate sections:
+```
+
+```
 
 ## Format 2
 UTC   LAT   Long   P   T   Hu   Ws   Wd   Alt   D   Rs\
