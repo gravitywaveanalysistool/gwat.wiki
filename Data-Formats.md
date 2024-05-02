@@ -50,9 +50,9 @@ ___     ___     ____    _       _       __      __      __      ___     _       
 Due to format 2 not containing header data for tropopauses, launch date, latitude, and station name, this format will miss some data for the graph titles and tropopause. Our workaround includes us calculating the tropopause based off of the data and omitting the rest of the data from the graphs.
 
 ## Converting format 2 to format 1
-Since researchers may want graphs with the extra information this format leaves out, a way to convert format 2 to format 1 is possible so researchers may input a tropopause they desire and also get more informative graphs.
+Since researchers may want graphs with the extra information format 2 leaves out, a way to convert format 2 to format 1 is possible so researchers may input a tropopause they desire and also get more informative graphs.
 
-To convert, a stripped down section of format 1's header data must be added to format 2:
+To convert, a stripped down section of format 1's header data must be added to format 2 manually by the user:
 ```
 Launch Date:                  ________
 Station Name:                 ________
@@ -67,4 +67,4 @@ ___     ___     ____    _       _       __      __      __      ___     _       
 ___     ___     ____    _       _       __      __      __      ___     _       __
 ...
 ``` 
-NOTE: It is important to leave the whitespace below "Profile Data:" as if no space is present the first line of data will be skipped
+NOTE: It is important to leave the blank line below "Profile Data:" as if no space is present the first line of data will be skipped
