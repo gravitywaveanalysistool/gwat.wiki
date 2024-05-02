@@ -6,7 +6,22 @@ NOTE: Data should be quality controlled before using the GWAT
 ## Format 1
 The first format is a file that contains both header data and profile data in separate sections:
 ```
-
+Flight Information:
+Launch Date:            	      	                        	________________	     	                       	          	Launch Time: 	     	            	_____  	          	        	End of Ascent:	     	         	______
+Station name:           	      	                        	______            	     	                       	          	Serialnumber:	     	            	_______
+Ground values:
+Pressure:               	      	                        	___ hPa              	     	                       	          	Temperature: 	     	            	___ °C   	          	        	Humidity:     	     	         	__ %
+Wind Direction:         	      	                        	___ °                   	     	                       	          	Wind Speed:  	     	            	_ m/s     	          	        	Cloud group:  	     	         	_////
+Position:
+Longitude:              	      	                        	_____ °               	     	                       	          	Latitude:    	     	            	_____ ° 	          	        	Altitude:     	     	         	_ m
+Staff:
+Company:                	      	                        	
+Operator:               	      	                        	                        	     	                       	          	
+Events:
+Highest Point:          	      	                        	___ hPa                	     	                       	          	_____ m
+Tropopauses:            	      	                        	1.: ___ hPa           	     	                       	          	2.: ___ hPa 	     	            	
+Max Winds:              	      	                        	1.: ___ hPa           	     	                       	          	             	     	            	
+Remarks:
 ```
 
 ## Format 2
