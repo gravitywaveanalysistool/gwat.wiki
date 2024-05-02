@@ -4,7 +4,7 @@ GWAT supports two formats for data\
 NOTE: Data should be quality controlled before using the GWAT
 
 ## Format 1
-The first format is a file that contains both header data and profile data in separate sections:
+The first format is a file that contains both header data and profile data in separate sections, with the underscores being filled in with actual data values:
 ```
 Flight Information:
 Launch Date:            	      	                        	________________	     	                       	          	Launch Time: 	     	            	_____  	          	        	End of Ascent:	     	         	______
